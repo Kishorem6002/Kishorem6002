@@ -23,9 +23,9 @@ Building AI-powered systems, scalable web applications, and solving real-world p
 
 # 🚀 About Me
 
-- 🎓 Computer Science Student
+
 - 🤖 Passionate about Artificial Intelligence & Machine Learning
-- 🌐 MERN Stack Developer
+- 🌐 Full stack Developer
 - 🧠 Problem Solver
 - 🚚 Building Agentic AI & Optimization Systems
 - 📈 Interested in Scalable Software and Intelligent Applications
