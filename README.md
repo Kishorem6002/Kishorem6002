@@ -1,119 +1,285 @@
-<h1 align="center">Hi 👋, I'm Kishore M</h1>
 
-<h3 align="center">
-Machine Learning Engineer • Full Stack Developer • Problem Solver
-</h3>
+<div align="center">
 
-<p align="center">
-Building AI-powered systems, scalable web applications, and solving real-world problems through technology.
-</p>
+<!-- ANIMATED HERO BANNER -->
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Machine+Learning+Engineer;MERN+Stack+Developer;Always+Learning+Something+New" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050510,20:130B35,45:32106B,75:164E83,100:050510&text=KISHORE%20M&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20ENGINEER&descSize=15&descAlignY=58&animation=twinkling" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/Kishorem6002">
-    <img src="https://img.shields.io/github/followers/Kishorem6002?label=Followers&style=for-the-badge" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Kishorem6002&style=for-the-badge" />
-</p>
+<br/>
 
----
+<!-- ANIMATED TYPING -->
 
-# 🚀 About Me
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=650&color=8B5CF6&center=true&vCenter=true&width=850&height=60&lines=Artificial+Intelligence+Engineer;Machine+Learning+%26+Deep+Learning;Computer+Vision+%26+Natural+Language+Processing;Agentic+AI+%26+Generative+AI;Python+%7C+FastAPI+%7C+PyTorch;Engineering+Intelligence+for+Real+World+Impact." />
 
+<br/><br/>
 
-- 🤖 Passionate about Artificial Intelligence & Machine Learning
-- 🌐 Full stack Developer
-- 🧠 Problem Solver
-- 🚚 Building Agentic AI & Optimization Systems
-- 📈 Interested in Scalable Software and Intelligent Applications
-- 💡 Love turning ideas into impactful products
+<!-- PROFILE BADGES -->
 
----
+<img src="https://img.shields.io/github/followers/Kishorem6002?style=for-the-badge&logo=github&logoColor=white&color=7C3AED&labelColor=080816" />
+<img src="https://komarev.com/ghpvc/?username=Kishorem6002&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
 
-# 🛠️ Tech Stack
+<br/><br/>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,javascript,java,mysql,react,html,css,tailwind,nodejs,express,mongodb,tensorflow,pytorch,git,github,vscode,postman" />
-</p>
+<a href="https://github.com/Kishorem6002">
+<img src="https://img.shields.io/badge/GITHUB-Explore-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/kishore-m-851805330/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://leetcode.com/u/kishorem_2006/">
+<img src="https://img.shields.io/badge/LEETCODE-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+</div>
 
 ---
 
-# 🔥 Featured Projects
+<!-- ABOUT ME -->
 
-## 🤖 Civility AI
+<h2 align="center">◈ ABOUT ME</h2>
 
-An AI-powered multimodal content moderation and analysis platform designed to detect toxic, abusive, harmful, or inappropriate content across multiple media formats.
+I'm **Kishore M**, an AI and Machine Learning Engineer passionate about transforming complex real-world problems into intelligent technology solutions.
 
-### 🚀 Key Features
+My interests span Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Generative AI and Agentic AI.
 
-- 📝 Text Toxicity & Hate Speech Detection
-- 🖼️ Image Content Analysis
-- 🎥 Video Content Moderation
-- 🎙️ Audio & Speech Analysis
-- 📊 Intelligent Reporting & Insights
+I focus on developing complete intelligent applications, combining machine learning models, Python backend engineering, API development and scalable system integration.
 
+- 🤖 Passionate about Artificial Intelligence and Machine Learning.
+- 🧠 Exploring Deep Learning, Neural Networks and Intelligent Automation.
+- 👁️ Building Computer Vision and Multimodal AI applications.
+- 🧬 Exploring Agentic AI, LLMs and Generative AI.
+- ⚙️ Developing AI-powered backend systems using Python and FastAPI.
+- 📊 Interested in Predictive Analytics, Optimization and Data Science.
+- 💡 Turning innovative ideas into practical intelligent products.
 
-## 🌾 Agro Connect
+<div align="center">
 
-A smart agriculture platform that bridges the gap between farmers, buyers, suppliers, and agricultural experts through a unified digital ecosystem.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=600&height=35&lines=Think+Intelligently.;Engineer+Precisely.;Build+Meaningfully." />
 
-### Key Features
-
-- Farmer and Buyer Marketplace
-- Crop Recommendation System
-- Weather-Based Farming Insights
-- Agricultural Product Listings
-
-## 💰 MR.CFO
-
-An AI-powered Financial Management Software that helps businesses and individuals monitor, analyze, and optimize their financial activities through machine learning-driven insights.
-
-### Key Features
-
-- Expense Tracking & Categorization
-- Revenue and Profit Analysis
-- Budget Planning
-- Financial Forecasting
-- AI-Based Expense Prediction
-- Personalized Financial Recommendations
-- Interactive Analytics Dashboard
-
-## 🤖 NLP & Machine Learning Projects
-Semantic Search • Text Classification • Sentence Embeddings • Predictive Analytics
-
-## 🌐 Full Stack MERN Applications
-Authentication • REST APIs • Dashboards • Database Integration
-
+</div>
 
 ---
 
-# 🏆 Competitive Programming
+<!-- TECHNOLOGY STACK -->
 
-- LeetCode: https://leetcode.com/u/kishorem_2006/
-- CodeChef: https://www.codechef.com/users/kishorem_005
-- Codeforces: https://codeforces.com/profile/kishorem.2006
+<h2 align="center">◈ TECHNOLOGY STACK</h2>
+
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" />
+
+<br/><br/>
+
+**AI / MACHINE LEARNING / DEEP LEARNING**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+<br/><br/>
+
+**BACKEND ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" />
+
+<br/><br/>
+
+**DATABASES & DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,docker,git,github,linux,vscode,postman&theme=dark" />
+
+</div>
+
+### Core Expertise
+
+- Machine Learning & Predictive Modeling
+- Deep Learning & Neural Networks
+- Computer Vision & Image Processing
+- Natural Language Processing
+- Semantic Search & Sentence Embeddings
+- Multimodal Artificial Intelligence
+- Large Language Models
+- Agentic AI & Intelligent Automation
+- Model Optimization & Evaluation
+- AI Model Serving & FastAPI Integration
 
 ---
 
-# 📊 GitHub Analytics
+<!-- FEATURED PROJECTS -->
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Kishorem6002&show_icons=true&theme=tokyonight)
+<h2 align="center">◈ FEATURED PROJECTS</h2>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorem6002&layout=compact&theme=tokyonight)
+### 🤖 01. LexShield — Multimodal AI Content Moderation
 
-![Streak](https://streak-stats.demolab.com?user=Kishorem6002&theme=tokyonight)
+An AI-powered multimodal content moderation and analysis platform designed to detect toxic, abusive, harmful and inappropriate content across multiple media formats.
+
+**Key Features**
+
+- 📝 Text Toxicity and Hate Speech Detection
+- 🖼️ Intelligent Image Content Analysis
+- 🎥 Video Content Moderation and Frame Analysis
+- 🎙️ Audio and Speech Analysis
+- 📊 Automated Moderation Decisions and Reporting
+- 🔍 Evidence-Based Content Analysis
+
+**Technology:** Python · FastAPI · PyTorch · Deep Learning · Computer Vision · NLP
 
 ---
 
-# 🤝 Connect With Me
+### 🌾 02. AgroConnect — Intelligent Agriculture Ecosystem
 
-- GitHub: https://github.com/Kishorem6002
-- LinkedIn: https://www.linkedin.com/in/kishore-m-851805330/
-- LeetCode: https://leetcode.com/u/kishorem_2006/
+A smart agriculture platform connecting farmers, buyers, suppliers and agricultural experts through a unified digital ecosystem.
+
+**Key Features**
+
+- 🌱 Machine Learning-Based Crop Recommendation
+- 🌦️ Weather-Based Farming Insights
+- 🛒 Farmer and Buyer Marketplace
+- 📦 Agricultural Product Listings
+- 📈 Data-Driven Agricultural Decision Support
+
+**Technology:** Python · Machine Learning · Predictive Analytics · FastAPI
 
 ---
 
-<h3 align="center">⭐ Transforming Ideas into Intelligent Solutions ⭐</h3>
+### 💰 03. MR.CFO — AI-Powered Financial Intelligence
+
+An intelligent financial management platform designed to help businesses and individuals monitor, analyze and optimize their financial activities through data-driven insights.
+
+**Key Features**
+
+- 💳 Expense Tracking and Categorization
+- 📊 Revenue and Profit Analysis
+- 📅 Budget Planning and Financial Monitoring
+- 🔮 Financial Forecasting
+- 🧠 AI-Based Expense Prediction
+- 🎯 Personalized Financial Recommendations
+- 📈 Interactive Analytics Dashboard
+
+**Technology:** Python · Machine Learning · Predictive Modeling · Financial Analytics · FastAPI
+
+---
+
+### 🧠 04. NLP & Machine Learning Projects
+
+Exploring intelligent language-processing and predictive systems.
+
+- Semantic Search
+- Text Classification
+- Sentence Embeddings
+- Natural Language Understanding
+- Predictive Analytics
+- Machine Learning Model Development
+
+### ⚙️ 05. Python-Based Intelligent Applications
+
+Developing intelligent application backends and AI-powered software systems.
+
+- FastAPI-Based REST APIs
+- Authentication and API Integration
+- Database Integration
+- AI Model Integration and Inference
+- Scalable Backend Services
+- Intelligent Dashboards and Data-Driven Applications
+
+---
+
+<!-- RESEARCH -->
+
+<h2 align="center">◈ RESEARCH & EXPLORATION</h2>
+
+| Research Area | Focus |
+|:---|:---|
+| 🤖 Generative AI | LLMs, RAG, AI Applications |
+| 🧠 Agentic AI | AI Agents, Tool Calling, Workflows |
+| 👁️ Computer Vision | Object Detection, Image Understanding |
+| 📝 NLP | Embeddings, Semantic Search, Classification |
+| 🔬 Deep Learning | Neural Networks, Model Optimization |
+| ⚡ AI Engineering | FastAPI, Inference, Model Serving |
+| 📈 Predictive AI | Forecasting, Optimization, Analytics |
+
+---
+
+<!-- COMPETITIVE PROGRAMMING -->
+
+<h2 align="center">◈ COMPETITIVE PROGRAMMING</h2>
+
+<div align="center">
+
+<a href="https://leetcode.com/u/kishorem_2006/">
+<img src="https://img.shields.io/badge/LeetCode-kishorem__2006-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.codechef.com/users/kishorem_005">
+<img src="https://img.shields.io/badge/CodeChef-kishorem__005-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="https://codeforces.com/profile/kishorem.2006">
+<img src="https://img.shields.io/badge/Codeforces-kishorem.2006-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- GITHUB ANALYTICS -->
+
+<h2 align="center">◈ GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kishorem6002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080816&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorem6002&layout=compact&theme=tokyonight&hide_border=true&bg_color=080816&title_color=A78BFA&text_color=C9D1D9"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Kishorem6002&theme=tokyonight&hide_border=true&background=080816&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA"/>
+
+</div>
+
+---
+
+<!-- CONTRIBUTION ACTIVITY -->
+
+<h2 align="center">◈ DEVELOPMENT ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kishorem6002&bg_color=080816&color=A78BFA&line=22D3EE&point=FFFFFF&area=true&area_color=4C1D95&hide_border=true&custom_title=Contribution%20Activity" width="98%"/>
+
+</div>
+
+---
+
+<!-- CONNECT -->
+
+<h2 align="center">◈ LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="https://github.com/Kishorem6002">
+<img src="https://img.shields.io/badge/GitHub-Kishorem6002-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kishore-m-851805330/">
+<img src="https://img.shields.io/badge/LinkedIn-Kishore%20M-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://leetcode.com/u/kishorem_2006/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=1800&pause=600&color=22D3EE&center=true&vCenter=true&width=750&height=45&lines=The+Future+is+Intelligent.;Ideas+Into+Algorithms.;Algorithms+Into+Intelligence.;Intelligence+Into+Impact."/>
+
+<br/>
+
+**⭐ Transforming Ideas into Intelligent Solutions ⭐**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:050510,30:251052,65:4C1D95,100:0891B2&animation=twinkling" width="100%"/>
+
+</div>
